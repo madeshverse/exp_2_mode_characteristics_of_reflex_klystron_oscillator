@@ -69,11 +69,13 @@ As the bunches pass back through the resonator grids they interact with the gap 
 
 ## Observation
 
-*(Include your own table relevant to the experiment.)*
+<img width="1585" height="1600" alt="WhatsApp Image 2026-09-21 at 8 49 30 PM" src="https://github.com/user-attachments/assets/018d81e2-dc04-4b6a-b512-3186c81efa17" />
+
 
 ## Graph
 
-*(Include your own graph relevant to the experiment.)*
+<img width="1170" height="1600" alt="image" src="https://github.com/user-attachments/assets/e07377ea-9478-436c-a1c8-3da4a4698639" />
+
 
 ## Precautions
 
@@ -90,4 +92,4 @@ As the bunches pass back through the resonator grids they interact with the gap 
 
 ## Conclusion
 
-*(Write your own.)*
+The mode characteristics of the Reflex Klystron were studied successfully. The variation of output power with repeller voltage was observed, and the different modes of oscillation were identified. The experiment verified the principle of velocity modulation and electron bunching used for microwave generation.
